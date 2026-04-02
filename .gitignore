@@ -1,0 +1,8 @@
+*.png
+*.pdf
+*.root
+*.out
+*~
+plots*
+!*.cpp
+!*.C
